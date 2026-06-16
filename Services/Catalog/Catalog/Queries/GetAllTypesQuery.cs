@@ -3,7 +3,7 @@ using Catalog.Responses;
 
 namespace Catalog.Queries
 {
-    public class GetAllTypesQuery : IRequest<List<TypesResponse>>
+    public class GetAllTypesQuery : IRequest<IList<TypesResponse>>
     {
     }
 }

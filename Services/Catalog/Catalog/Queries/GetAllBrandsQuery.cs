@@ -2,7 +2,7 @@
 using MediatR;
 namespace Catalog.Queries
 {
-    public record GetAllBrandsQuery : IRequest<List<BrandResponse>>
+    public record GetAllBrandsQuery : IRequest<IList<BrandResponse>>
     {
 
     }

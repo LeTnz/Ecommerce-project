@@ -64,7 +64,7 @@ namespace Catalog.Controllers
             }
             return NoContent();
         }
-        [HttpPut("{id}")]
+        [HttpPut]
         public async Task<ActionResult> UpdateProduct(string id, UpdateProductDto updateProductDto)
         {
             var command = updateProductDto.ToCommand(id);

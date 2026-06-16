@@ -9,7 +9,7 @@ namespace Catalog.Repositories
         {
             var client = new MongoClient(config["DatabaseSettings:ConnectionString"]);
             var db = client.GetDatabase(config["DatabaseSettings:DatabaseName"]);
-            _brands = db.GetCollection<ProductBrand>(config["DatabaseSettings:BrandsCollectionName"]);
+            _brands = db.GetCollection<ProductBrand>(config["DatabaseSettings:BrandCollectionName"]);
         }
 
         public async Task<IEnumerable<ProductBrand>> GetAllBrands()

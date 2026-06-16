@@ -27,7 +27,8 @@ namespace Catalog.Mappers
                 {
                     Id = product.Type.Id,
                     Name = product.Type.Name
-                }
+                },
+                CreatedDate = product.CreatedDate
             };
 
         }
